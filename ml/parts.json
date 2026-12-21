@@ -1,0 +1,14 @@
+{
+  "wasm/vision_wasm_internal.wasm": {
+    "parts": 2,
+    "bytes": 13793926
+  },
+  "models/pose_landmarker_full.task": {
+    "parts": 2,
+    "bytes": 9398198
+  },
+  "models/selfie_multiclass_256x256.tflite": {
+    "parts": 2,
+    "bytes": 16371837
+  }
+}
