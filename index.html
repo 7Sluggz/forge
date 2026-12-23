@@ -12,10 +12,19 @@
     <link rel="icon" href="/forge/icons/icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/forge/icons/apple-touch-icon.png" />
     <title>FORGE</title>
-    <script type="module" crossorigin src="/forge/assets/index-DzMB4cuf.js"></script>
-    <link rel="stylesheet" crossorigin href="/forge/assets/index-Sy7M9RjV.css">
+    <script>
+      // the look chosen last time, before anything paints (src/ui/theme.ts keeps it current)
+      try {
+        var t = localStorage.getItem('forge.theme');
+        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      } catch (e) { document.documentElement.dataset.theme = 'light'; }
+    </script>
+    <style>html{background:#e3e3e7}html[data-theme=dark]{background:#0b0b0c}.splash{place-items:center;min-height:100dvh;margin:0;display:grid}.splash .brand{letter-spacing:.12em;color:#111114;font:700 40px Oswald,Arial Narrow,system-ui,sans-serif}html[data-theme=dark] .splash .brand{color:#f4f4f6}.splash .brand span{color:#e50914}</style>
+    <script type="module" crossorigin src="/forge/assets/index-vc_kjgvb.js"></script>
+    <link rel="stylesheet" crossorigin href="/forge/assets/index-frqYIvel.css">
   <link rel="manifest" href="/forge/manifest.webmanifest"></head>
   <body>
-    <div id="app"></div>
+    <div id="app"><div class="splash"><div class="brand">FORG<span>E</span></div></div></div>
   </body>
 </html>
